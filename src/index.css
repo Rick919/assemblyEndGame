@@ -1,0 +1,153 @@
+body{
+  margin: 0;
+}
+
+#root{
+  background-color: #282726;
+  max-width: 500px;
+  margin: auto;
+  height: 500px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+}
+
+header{
+  max-width: 400px;
+}
+
+header > h1{
+  font-size: 1.4em;
+  color: #F9F4DA;
+}
+
+header > p{
+  color: #8E8E8E;
+}
+
+.won{
+  background-color: #10A95B;
+}
+.lost{
+  background-color: #BA2A2A;
+}
+
+.farewell{
+  background-color: #7A5EA7;
+ 
+}
+section.game-status{
+  color: #F9F4DA;
+  border-radius: 5px;
+  height: 59px;
+  max-width: 340px;
+  margin-bottom: 30px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+section.game-status > h2{
+  margin-bottom: 0;
+  font-size: 1.2em;
+}
+
+section.game-status > p{
+  margin-top: 0;
+}
+
+section.languages{
+  display: flex;
+  flex-wrap: wrap;
+  max-width: 300px;
+  gap: 2px;
+  justify-content: center;
+  margin: auto;
+}
+
+section.languages > span.language{
+  padding: 3px;
+  border-radius: 2px;
+  font-size: .8em;
+}
+
+section.languages > span.language {
+    border-radius: 3px;
+    padding: 4.5px;
+    position: relative;
+}
+
+span.language.lost::before {
+    content: "💀";
+    position: absolute;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 100%;
+    width: 100%;
+    font-size: 0.85rem;
+    top: 0;
+    left: 0;
+    background-color: rgba(0, 0, 0, 0.7);
+}
+
+section.word{
+  font-size: 1.4em;
+  margin: 20px;
+  display: flex;
+  gap: 3px;
+  justify-content: center;
+}
+
+section.word > span.word-letter{
+  background-color: #323232;
+  padding: 5px;
+  border-bottom: 2px solid #F9F4DA;
+  width: 20px;
+  height: 20px;
+  color: #F9F4DA;
+  font-size: .8em;
+}
+
+section.word > span.correctLetters{
+  color: #BA2A2A;
+}
+
+section.keyboard-elements{
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 2px;
+  max-width: 340px;
+}
+
+section.keyboard-elements > button.letter.wrong{
+  background-color:  #EC5D49;
+}
+section.keyboard-elements > button.letter.correct{
+  background-color: #10A95B;
+}
+
+section.keyboard-elements > button.letter{
+  background-color: #FCBA29;
+  padding: 6px;
+  width: 30px;
+  height: 30px;
+  border-radius: 2px;
+  cursor: pointer;
+  font-size: .7em;
+  color: #1E1E1E;
+}
+
+.newGame-btn{
+  padding: 10px;
+  margin:20px;
+  width: 228px;
+  height: 40px;
+  border-radius: 5px;
+  background-color: #11B5E5;
+  color: #1E1E1E;
+  cursor: pointer;
+  font-size: 1em;
+}
